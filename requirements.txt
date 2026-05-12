@@ -1,0 +1,6 @@
+torch
+vllm
+transformers
+datasets
+sympy
+openai
