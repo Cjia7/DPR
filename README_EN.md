@@ -37,11 +37,8 @@ DPR/
       bbh/
       cot-prompts/
       gpqa_main.csv
-      gsm8k/
-        test-00000-of-00001.parquet
+      gsm8k.parquet
       ifeval.jsonl
-      math/
-        *.parquet
       mmlu_pro_validation.parquet
       mmlu_pro_test.parquet
       murder_mystery.csv
@@ -105,7 +102,7 @@ python scripts/eval/run_gpqa.py \
 python -m npti.eval.eval_bbh --input outputs/bbh --output_dir results/bbh_eval
 python -m npti.eval.eval_gpqa --input outputs/gpqa --output_dir results/gpqa_eval
 ```
-
+<!-- 
 ## Citation
 ```bibtex
 @article{persona_steering_2026,
@@ -114,4 +111,4 @@ python -m npti.eval.eval_gpqa --input outputs/gpqa --output_dir results/gpqa_eva
   journal   = {TBD},
   year      = {2026}
 }
-```
+``` -->

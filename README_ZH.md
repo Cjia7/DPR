@@ -103,7 +103,7 @@ python -m npti.eval.eval_bbh --input outputs/bbh --output_dir results/bbh_eval
 python -m npti.eval.eval_gpqa --input outputs/gpqa --output_dir results/gpqa_eval
 ```
 
-## 引用
+<!-- ## 引用
 ```bibtex
 @article{persona_steering_2026,
   title     = {A Systematic Analysis of the Impact of Persona Steering on LLM Capabilities},
@@ -111,4 +111,4 @@ python -m npti.eval.eval_gpqa --input outputs/gpqa --output_dir results/gpqa_eva
   journal   = {TBD},
   year      = {2026}
 }
-```
+``` -->
